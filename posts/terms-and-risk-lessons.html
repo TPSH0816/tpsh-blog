@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<atem:parameter name="path">~/workspace/projects/tpsh-blog/posts/terms-and-risk-lessons.html</atem:parameter>
+<atem:parameter name="content"><!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>部署前先查条款：两次封号换来的教训 - TPSH的小窝</title>
+<meta name="description" content="免费平台部署隧道、代理、探针之前先查条款，风控意识比配置更重要。">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="house">🏠</div>
+  <h1><a href="../index.html">TPSH的小窝</a></h1>
+  <p>免费服务器的领取、攒分与避坑记录</p>
+</header>
+<main>
+<a class="back" href="../index.html">← 返回首页</a>
+<article class="post">
+  <div class="meta">2026-12-16<span class="tag">避坑</span><span class="tag">条款</span></div>
+  <h1>部署前先查条款：两次封号换来的教训</h1>
+
+  <p>折腾免费服务器以来，最贵的两次学费都不是钱，是账号被封。复盘下来，原因高度一致：软件先装上了，条款后看的。</p>
+
+  <h2>第一次：隧道软件撞上明文禁令</h2>
+  <p>某免费容器平台的条款里明文禁止 proxy、VPN、tunnelling 和 relay 类软件。我当时为了给网盘服务套一个固定域名，装了隧道工具，结果账号被关停，申诉也被驳回。讽刺的是，网盘服务本身完全合规，被封纯粹是因为多装了那一个隧道。</p>
+
+  <h2>第二次：监控探针被误判成隧道</h2>
+  <p>换了个账号、只装合规应用之后，我又顺手装了服务器监控探针。探针需要和面板保持长连接，还带远程命令执行功能，平台的自动巡查直接把它判定为隧道/远程控制类软件，账号再次被关。客服邮件里点名的正是这两样东西。</p>
+  <p>这件事的教训是：平台巡查看的是行为特征，不是你的意图。「我只是监控一下」在自动判定面前没有解释权。</p>
+
+  <h2>现在定的规矩</h2>
+  <ul>
+    <li><strong>部署前先查条款</strong>：隧道、VPN、代理、文件分享、探针这类软件，先确认平台禁不禁，确认不违反再部署。</li>
+    <li><strong>注意风控信号</strong>：异常登录、频繁换 IP 和浏览器、多账号，都是触发审查的常见原因，能避免就避免。</li>
+    <li><strong>一个账号只做合规的事</strong>：被封过的平台不要换号绕行，更不要用批量别名注册。老老实实只装条款允许的应用，账号才能长久。</li>
+    <li><strong>监控换个方式</strong>：条款禁止探针的平台，就用外部端点探测代替，不在机器里装任何长连接 agent。</li>
+  </ul>
+
+  <div class="callout">免费平台的本质是厂商用闲置资源换用户，条款就是这场交易的边界。守边界，资源能用很多年；踩边界，配置再高也是一次性的。</div>
+
+  <h2>结论</h2>
+  <p>现在每领一台新机器，我的顺序都是：先查条款、再评估风控、最后才部署。慢五分钟，省一个账号。这条经验，值得写在小窝的墙上。</p>
+</article>
+</main>
+<footer class="site">TPSH的小窝 · 慢慢更新，不急</footer>
+</body>
+</html>
+</atem:parameter>
+</atem:invoke>
+</atem:function_calls>

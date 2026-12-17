@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>用 $200 赠金养两台服务器一年 - TPSH的小窝</title>
+<meta name="description" content="AWS 注册赠金覆盖东京、首尔两台入门服务器一年的账目与防扣费做法。">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="house">🏠</div>
+  <h1><a href="../index.html">TPSH的小窝</a></h1>
+  <p>免费服务器的领取、攒分与避坑记录</p>
+</header>
+<main>
+<a class="back" href="../index.html">← 返回首页</a>
+<article class="post">
+  <div class="meta">2026-12-18<span class="tag">AWS</span><span class="tag">赠金</span></div>
+  <h1>用 $200 赠金养两台服务器一年：账要算在前面</h1>
+
+  <p>很多人说 AWS 免费只有 6 个月，这话只对了一半：新账号的 Free Plan 本身最长 6 个月，但注册赠金的有效期是 12 个月。升级到付费计划之后，6 个月的关户限制解除，剩余赠金继续抵扣账单。所以真正的玩法是：赠金领满，选便宜的机器，把一年的账提前算清。</p>
+
+  <h2>账目</h2>
+  <ul>
+    <li>注册赠金 $100，加上几项最便宜的额外活动（设预算、建表、部署示例应用等）各 $20，凑满 $200。</li>
+    <li>机器选 Lightsail 入门档：1GB 内存、每月 2TB 流量，$7/月/台。东京、首尔各一台，一年约 $168，赠金覆盖后还剩约 $32 缓冲。</li>
+    <li>不勾自动快照、不加额外服务，账单就只有这两台机器的月租。</li>
+  </ul>
+
+  <h2>防扣费要落到实处</h2>
+  <p>「不会扣卡」不能只靠口头保证，我给自己设了四层盯防：</p>
+  <ul>
+    <li><strong>预算告警</strong>：月预算设成 $0.01，实际花费一超过就发邮件——只要开始花钱，立刻知道。</li>
+    <li><strong>每月核账</strong>：固定日子看一次账单和赠金余额，确认赠金在正常抵扣、没有意外收费项。</li>
+    <li><strong>流量上限自动断</strong>：每台机器本地统计当月流量，接近额度上限（留 200GB 余量）就自动停掉主要服务，下个月自动恢复。超额流量是这类套餐最容易翻车的地方。</li>
+    <li><strong>到期前删除提醒</strong>：赠金到期前约两周提醒删掉全部付费资源，赶在开始真实扣费之前。</li>
+  </ul>
+
+  <div class="callout">一个容易被忽略的细节：流量统计口径。面板上看到的「累计流量」往往是开机以来的网卡计数，重启就清零，不能拿来对月额度。要防超额，得用按自然月统计的本地工具，并留足余量。</div>
+
+  <h2>结论</h2>
+  <p>赠金类免费的核心不是「领到」，而是「用完之前全身而退」。账算清、告警设好、到期删除有提醒，这一年就是踏实的。等赠金到期，机器删掉，账号保留，博客这类 $0 档服务还能继续跑——这也是这个小窝存在的原因。</p>
+</article>
+</main>
+<footer class="site">TPSH的小窝 · 慢慢更新，不急</footer>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一晚领了四个免费 VPN，结论是各有各的坑 - TPSH的小窝</title>
+<meta name="description" content="Windscribe、vpn.now、Proton VPN、iVPN 免费档实测：额度、设备数与配置文件。">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="house">🏠</div>
+  <h1><a href="../index.html">TPSH的小窝</a></h1>
+  <p>免费服务器的领取、攒分与避坑记录</p>
+</header>
+<main>
+<a class="back" href="../index.html">← 返回首页</a>
+<article class="post">
+  <div class="meta">2026-12-17<span class="tag">免费 VPN</span></div>
+  <h1>一晚领了四个免费 VPN，结论是各有各的坑</h1>
+
+  <p>起因很简单：手头一个免费代理订阅从 3 台设备缩水到 1 台，电脑没得用了。于是全球找了一圈官方免费档、不绑卡的 VPN，一晚领了四个。实测下来，每个都有自己的小坑。</p>
+
+  <h2>Windscribe：老牌，但登录会限流</h2>
+  <p>免费档确认邮箱后 10GB/月、10 个国家、设备不限，是四个里最均衡的。坑在细节：确认邮件延迟了很久才到；手机 App 登录时如果走的是共享节点出口，会被按 IP 限流（Rate limited），换个出口或等一会儿就好。另外免费档不能生成 WireGuard 配置文件，只能用官方客户端——想当节点导入其他客户端的，这条路走不通。</p>
+
+  <h2>vpn.now：不限流量，但手机没 App</h2>
+  <p>免费不限流量、不限设备，代价是限速 10Mbps、只有纽约服务器。更大的坑是文档和实际对不上：一份指南写可以下载配置文件，另一份写装官方应用用激活码，后台实测只有激活码、没有配置文件下载，而且 iOS 版应用还没上架。结论：电脑上当兜底可以，手机暂时用不了。教训是官方文档也不能全信，后台实际有什么才算数。</p>
+
+  <h2>Proton VPN：唯一能下配置当节点的</h2>
+  <p>免费档不限流量、10 个国家随机服务器，但只有 1 台设备。它的优势是后台能生成标准 WireGuard 配置文件，导入任何支持 WireGuard 的客户端就能当一条节点用，和自己的服务器节点并排放在一起。1 台设备的名额给手机还是电脑，要先想清楚再下载配置。</p>
+
+  <h2>iVPN：官网直接挂了</h2>
+  <p>本来最像订阅型节点服务的一个，结果当晚官网源站宕机（Cloudflare 521），官方机器人发了消息也没反应。只能先设个每日巡查，等它恢复再补领。新厂商的稳定性，领取之前就要有心理预期。</p>
+
+  <div class="callout">几个通用提醒：激活码、订阅链接、配置文件都等同密码，不要截图外发，泄露了立刻重置；共享出口不要登录重要账号；免费档规则说变就变，重要用途别只押一家。</div>
+
+  <h2>结论</h2>
+  <p>四个免费 VPN 拼起来，手机和电脑都有了备用线路，总花费为零。代价是每个都要单独管理、额度各算各的。免费的东西从来不是没成本，成本是你的时间和耐心——算得过来就领，算不过来就放过。</p>
+</article>
+</main>
+<footer class="site">TPSH的小窝 · 慢慢更新，不急</footer>
+</body>
+</html>
